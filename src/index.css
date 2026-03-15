@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+  :root {
+    /* Light Theme */
+    --background: #F8FAFC;
+    --background-card: #FFFFFF;
+    --foreground: #0F172A;
+    --border-color: #E2E8F0;
+    --hover-bg: #F1F5F9;
+    --input-bg: #FFFFFF;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Refined Dark Theme — Sleek, deep grays instead of intense blue/black */
+      --background: #0B0F19; /* Very dark slate */
+      --background-card: #131B2C; /* Slightly lighter slate for cards */
+      --foreground: #F8FAFC;
+      --border-color: #243552; /* Subtle divider lines */
+      --hover-bg: #1D2A43; /* Hover state for dark mode */
+      --input-bg: #0F1624;
+    }
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    @apply font-sans antialiased;
+  }
+}
+
+@theme {
+  --color-brand-orange: #F5A623;
+  --font-sans: 'Inter', sans-serif;
+}
