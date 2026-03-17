@@ -1,0 +1,19 @@
+[
+  {
+    "id": "hrms-web",
+    "title": "HRMS Web",
+    "bannerImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop",
+    "logoUrl": "https://hrmsindia.calance.work/src/images/logo1.png",
+    "prodUrl": "https://hrmsindia.calance.work",
+    "stageUrl": "https://hrmsindia.stage.calance.work",
+    "category": "Management Tool"
+  },
+  {
+    "id": "sonarqube",
+    "title": "Sonarqube",
+    "bannerImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop",
+    "logoUrl": "https://sonarqube.calance.work/apple-touch-icon.png",
+    "prodUrl": "https://sonarqube.calance.work",
+    "category": "Code Quality Tool"
+  }
+]

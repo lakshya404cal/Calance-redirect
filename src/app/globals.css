@@ -15,12 +15,11 @@
 
   @media (prefers-color-scheme: dark) {
     :root {
-      /* Refined Dark Theme — Sleek, deep grays instead of intense blue/black */
-      --background: #0B0F19; /* Very dark slate */
-      --background-card: #131B2C; /* Slightly lighter slate for cards */
+      --background: #0B0F19;
+      --background-card: #131B2C;
       --foreground: #F8FAFC;
-      --border-color: #243552; /* Subtle divider lines */
-      --hover-bg: #1D2A43; /* Hover state for dark mode */
+      --border-color: #243552;
+      --hover-bg: #1D2A43;
       --input-bg: #0F1624;
     }
   }
